@@ -1,0 +1,93 @@
+{
+  "timestamp": "2026-02-11T23:35:39.132430",
+  "total_tests": 17,
+  "passed_tests": 16,
+  "success_rate": 94.11764705882352,
+  "results": [
+    {
+      "test": "User Registration",
+      "success": true,
+      "details": "Status: 200"
+    },
+    {
+      "test": "User Login",
+      "success": true,
+      "details": "Status: 200"
+    },
+    {
+      "test": "Get Current User",
+      "success": true,
+      "details": "Status: 200"
+    },
+    {
+      "test": "AI Dating Advice Generation",
+      "success": true,
+      "details": "Status: 200"
+    },
+    {
+      "test": "Get Posts Feed - Trending",
+      "success": true,
+      "details": "Status: 200"
+    },
+    {
+      "test": "Get Posts Feed - Latest",
+      "success": true,
+      "details": "Status: 200"
+    },
+    {
+      "test": "Get Posts Feed - Top",
+      "success": true,
+      "details": "Status: 200"
+    },
+    {
+      "test": "Create Voter Account",
+      "success": true,
+      "details": "Status: 200"
+    },
+    {
+      "test": "Upvote Post",
+      "success": true,
+      "details": "Status: 200"
+    },
+    {
+      "test": "Change to Downvote",
+      "success": true,
+      "details": "Status: 200"
+    },
+    {
+      "test": "Get Weekly Leaderboard",
+      "success": true,
+      "details": "Status: 200"
+    },
+    {
+      "test": "Get All-time Leaderboard",
+      "success": true,
+      "details": "Status: 200"
+    },
+    {
+      "test": "Get My Rank",
+      "success": true,
+      "details": "Status: 200"
+    },
+    {
+      "test": "Get Store Packages",
+      "success": true,
+      "details": "Status: 200"
+    },
+    {
+      "test": "Get User Inventory",
+      "success": false,
+      "details": "Status: 404, Error: User not found"
+    },
+    {
+      "test": "Get FOMO Triggers",
+      "success": true,
+      "details": "Status: 200"
+    },
+    {
+      "test": "User Logout",
+      "success": true,
+      "details": "Status: 200"
+    }
+  ]
+}
