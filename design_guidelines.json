@@ -1,0 +1,145 @@
+{
+  "identity": {
+    "name": "Competitive AI Dating Arena",
+    "persona": "E1 - The Anti-AI Designer",
+    "tone": "High-Voltage, Flirty, Competitive, Futuristic Noir",
+    "audience": "Gen Z/Millennials (18-35), Gamers, Status-Seekers",
+    "mission": "Turn dating advice into a spectator sport."
+  },
+  "typography": {
+    "font_family": {
+      "headings": "Barlow Condensed, sans-serif",
+      "body": "Manrope, sans-serif",
+      "mono": "JetBrains Mono, monospace"
+    },
+    "weights": {
+      "headings": "800 (ExtraBold) or 900 (Black)",
+      "body": "400 (Regular) and 500 (Medium)"
+    },
+    "scale": {
+      "h1": "text-5xl md:text-7xl tracking-tighter uppercase",
+      "h2": "text-3xl md:text-5xl tracking-tight uppercase",
+      "h3": "text-2xl md:text-3xl font-bold",
+      "body": "text-base md:text-lg leading-relaxed",
+      "caption": "text-xs md:text-sm tracking-widest uppercase text-muted-foreground"
+    },
+    "import_url": "https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;800;900&family=Manrope:wght@400;500;700&family=JetBrains+Mono:wght@400&display=swap"
+  },
+  "colors": {
+    "palette": {
+      "background": "#09090b",
+      "foreground": "#fafafa",
+      "card": "#18181b",
+      "card_foreground": "#fafafa",
+      "popover": "#09090b",
+      "popover_foreground": "#fafafa",
+      "primary": "#dc2626",
+      "primary_foreground": "#fafafa",
+      "secondary": "#27272a",
+      "secondary_foreground": "#fafafa",
+      "muted": "#27272a",
+      "muted_foreground": "#a1a1aa",
+      "accent": "#facc15",
+      "accent_foreground": "#09090b",
+      "destructive": "#7f1d1d",
+      "destructive_foreground": "#fafafa",
+      "border": "#27272a",
+      "input": "#27272a",
+      "ring": "#dc2626"
+    },
+    "gradients": {
+      "hero_glow": "radial-gradient(circle at center, rgba(220, 38, 38, 0.15) 0%, rgba(9, 9, 11, 0) 70%)",
+      "gold_shine": "linear-gradient(135deg, #facc15 0%, #a16207 100%)",
+      "glass_surface": "linear-gradient(180deg, rgba(39, 39, 42, 0.4) 0%, rgba(39, 39, 42, 0.1) 100%)"
+    },
+    "usage_rules": {
+      "primary": "Use ONLY for main CTAs (Boost, Submit, Login). Do not overuse.",
+      "accent": "Use for Leaderboard Ranks (1st, 2nd, 3rd) and Premium features.",
+      "background": "Always dark. Never pure black (#000000), use #09090b.",
+      "text": "Headings are white (#fafafa). Body is gray (#a1a1aa). Never use pure white for body text."
+    }
+  },
+  "visual_enhancers": {
+    "borders": {
+      "default": "border border-white/10",
+      "active": "border border-red-600/50 shadow-[0_0_15px_rgba(220,38,38,0.3)]",
+      "gold": "border border-yellow-500/50 shadow-[0_0_15px_rgba(250,204,21,0.2)]"
+    },
+    "shadows": {
+      "card": "0 8px 32px rgba(0, 0, 0, 0.4)",
+      "glow": "0 0 20px rgba(220, 38, 38, 0.4)"
+    },
+    "glassmorphism": {
+      "heavy": "bg-zinc-950/70 backdrop-blur-xl border-white/5",
+      "light": "bg-white/5 backdrop-blur-md border-white/10"
+    },
+    "textures": "Use a subtle noise overlay (opacity 0.03) on the main background to prevent banding and add grit."
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-primary hover:bg-red-500 text-white font-bold uppercase tracking-wider rounded-sm transition-all hover:scale-105 active:scale-95 shadow-[0_0_10px_rgba(220,38,38,0.5)]",
+      "secondary": "bg-secondary hover:bg-zinc-700 text-white font-medium rounded-sm border border-white/10",
+      "ghost": "hover:bg-white/5 text-zinc-400 hover:text-white"
+    },
+    "cards": {
+      "default": "bg-card border border-border rounded-lg p-6 shadow-lg relative overflow-hidden group",
+      "interactive": "hover:border-primary/50 transition-colors duration-300 cursor-pointer"
+    },
+    "inputs": {
+      "default": "bg-zinc-900/50 border-white/10 focus:border-primary/50 focus:ring-1 focus:ring-primary/50 rounded-md text-white placeholder:text-zinc-600"
+    },
+    "leaderboard_row": {
+      "base": "flex items-center justify-between p-4 border-b border-white/5 hover:bg-white/5 transition-colors",
+      "top_3": "bg-gradient-to-r from-yellow-500/10 to-transparent border-l-4 border-l-yellow-500"
+    }
+  },
+  "layout_strategies": {
+    "mobile_first": "All layouts must stack vertically on mobile. Use bottom navigation for mobile app feel.",
+    "bento_grid": "For dashboards, use a bento grid (CSS Grid) with varying cell sizes. Don't just use equal columns.",
+    "container": "max-w-7xl mx-auto px-4 md:px-8",
+    "spacing": "Use generous padding. Section gap: py-20 or py-24. Card padding: p-6 or p-8."
+  },
+  "motion": {
+    "library": "framer-motion",
+    "transitions": {
+      "page": "initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -20 }} transition={{ duration: 0.3 }}",
+      "hover": "whileHover={{ scale: 1.02 }} whileTap={{ scale: 0.98 }}",
+      "list_stagger": "variants={{ hidden: { opacity: 0 }, show: { opacity: 1, transition: { staggerChildren: 0.1 } } }}"
+    },
+    "micro_interactions": "Heart icons should 'pop' when clicked. Progress bars should fill smoothly."
+  },
+  "images": {
+    "hero_background": {
+      "url": "https://images.unsplash.com/photo-1759888107509-baed70b46636?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NjZ8MHwxfHNlYXJjaHwxfHxjb3VwbGUlMjByb21hbnRpYyUyMG5pZ2h0JTIwY2l0eXxlbnwwfHx8fDE3NzA4NTIxNTl8MA&ixlib=rb-4.1.0&q=85",
+      "alt": "Couple overlooking city lights at night",
+      "usage": "Hero section background with heavy dark overlay (bg-black/60)"
+    },
+    "couple_vibe": {
+      "url": "https://images.unsplash.com/photo-1764148774308-6850a48448ec?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NjZ8MHwxfHNlYXJjaHwyfHxjb3VwbGUlMjByb21hbnRpYyUyMG5pZ2h0JTIwY2l0eXxlbnwwfHx8fDE3NzA4NTIxNTl8MA&ixlib=rb-4.1.0&q=85",
+      "alt": "Couple by river at night",
+      "usage": "Feature section or testimonial background"
+    },
+    "trophy_icon": {
+      "url": "https://images.unsplash.com/photo-1690890853391-0c1eabf839fc?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTB8MHwxfHNlYXJjaHwxfHxuZW9uJTIwdHJvcGh5JTIwd2lubmVyJTIwcG9kaXVtfGVufDB8fHx8MTc3MDg1MjE2NXww&ixlib=rb-4.1.0&q=85",
+      "alt": "Golden runner statue",
+      "usage": "Leaderboard header icon"
+    },
+    "boost_rocket": {
+      "url": "https://images.unsplash.com/photo-1516850228053-a807778c4e0f?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Nzh8MHwxfHNlYXJjaHwyfHxyb2NrZXQlMjBsYXVuY2glMjBzcGFjZSUyMG5lb258ZW58MHx8fHwxNzcwODUyMTcwfDA&ixlib=rb-4.1.0&q=85",
+      "alt": "SpaceX Rocket Launch",
+      "usage": "Boost feature modal or button icon"
+    }
+  },
+  "universal_guidelines": [
+    "DO NOT use gradients for text unless it's a very large headline.",
+    "DO NOT use pure black (#000000). Use #09090b or #121212.",
+    "Always add 'data-testid' to interactive elements.",
+    "Use 'sonner' for toasts.",
+    "Use 'lucide-react' for icons.",
+    "Ensure all text has sufficient contrast (WCAG AA).",
+    "Mobile-first: Check how it looks on small screens first.",
+    "Use 'clsx' and 'tailwind-merge' for class conditioning.",
+    "Avoid 'transition-all'. Be specific (e.g., 'transition-colors')."
+  ],
+  "instructions_to_main_agent": "You are building a high-stakes, competitive dating arena. The UI should feel like a mix between a dating app and a competitive game (e.g., Valorant/League client). Use the provided colors and fonts strictly. Implement the 'Bento' grid for the dashboard. Use the 'Glassmorphism' style for the cards. Ensure the 'Boost' and 'Power-up' features feel rewarding with animations."
+}
