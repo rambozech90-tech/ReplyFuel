@@ -37,10 +37,16 @@ const AuthProvider = ({ children }) => {
   const [loading, setLoading] = useState(true);
   const [token, setToken] = useState(localStorage.getItem("token"));
 
-  const checkAuth = async () => {
+  const checkAuth = async (currentToken) => {
+    const tokenToUse = currentToken || token;
+    if (!tokenToUse) {
+      setLoading(false);
+      return;
+    }
+    
     try {
       const response = await axios.get(`${API}/auth/me`, {
-        headers: token ? { Authorization: `Bearer ${token}` } : {},
+        headers: { Authorization: `Bearer ${tokenToUse}` },
         withCredentials: true
       });
       setUser(response.data);
@@ -55,7 +61,7 @@ const AuthProvider = ({ children }) => {
 
   useEffect(() => {
     checkAuth();
-  }, [token]);
+  }, []);
 
   const login = (newToken, userData) => {
     localStorage.setItem("token", newToken);
